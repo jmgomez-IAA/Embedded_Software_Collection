@@ -1,6 +1,16 @@
+This repository contains code under two licences.
+
+1. Code written by Juan Manuel Gómez is under the MIT licence below.
+
+2. Files that carry Christopher Kormanyos' (or Stephan Hage's) copyright notice come from the
+   real-time-cpp project (https://github.com/ckormanyos/real-time-cpp) and remain under the Boost
+   Software License, Version 1.0. See LICENSE_1_0.txt.
+
+-------------------------------------------------------------------------------
+
 MIT License
 
-Copyright (c) 2018 Juanma Gómez
+Copyright (c) 2018 Juan Manuel Gómez
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
